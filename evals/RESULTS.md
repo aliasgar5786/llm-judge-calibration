@@ -1,5 +1,16 @@
 # Judge calibration results
 
+## Results in plain English
+
+- **Headline:** Claude, used as a grader, agreed with human experts **70%** of the time on 64 answer pairs. Humans agree with each other **75%** of the time.
+- **What it means:** an AI grader is close to as reliable as a second human on this data, but not everywhere: it was trustworthy on reasoning questions (7 of 8) and weak on writing (4 of 8). The tool tells you, per category, where to trust it.
+- **Compared with:** GPT-4 as the grader (published results) agreed **66%**; "pick the longer answer" agreed 53%.
+- **Caveat:** 64 pairs from a public dataset; the Claude run is a preview.
+
+Detailed tables follow.
+
+---
+
 64 turn-1 pairs from the public MT-Bench human judgments (8 per category), truth = majority of human expert votes (19 ties). Human ceiling: a single expert agrees with the other experts' majority 388/516 = 75% of the time (leave-one-out, all turn-1 pairs with 3+ votes).
 
 | Judge | Agrees with humans (3-way) | Cohen's kappa | Picks the human winner (decisive pairs) | Opposite winner | 

@@ -1,5 +1,12 @@
 # Judge Calibration: can you trust an LLM to grade your agent?
 
+## Results in plain English
+
+- **Headline:** Claude, used as a grader, agreed with human experts **70%** of the time on 64 answer pairs. Humans agree with each other **75%** of the time.
+- **What it means:** an AI grader is close to as reliable as a second human on this data, but not everywhere: it was trustworthy on reasoning questions (7 of 8) and weak on writing (4 of 8). The tool tells you, per category, where to trust it.
+- **Compared with:** GPT-4 as the grader (published results) agreed **66%**; "pick the longer answer" agreed 53%.
+- **Caveat:** 64 pairs from a public dataset; the Claude run is a preview.
+
 Teams that ship agents grade them with another LLM ("LLM as judge") because people are slow. Before that judge's scores mean anything, someone has to check it against people. This repo is that check, run on public data with real human expert labels, plus a small tool to run the same check on your own labels.
 
 **Data:** 64 pairs from the public [MT-Bench human judgments](https://huggingface.co/datasets/lmsys/mt_bench_human_judgments) (LMSYS, CC-BY-4.0): one question, two model answers, and expert votes on which is better. Eight pairs per category (writing, roleplay, reasoning, math, coding, extraction, STEM, humanities), turn 1 only, seed 13. Truth is the majority of the human votes; pairs where humans split evenly are left out.
