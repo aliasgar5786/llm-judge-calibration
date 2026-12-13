@@ -1,0 +1,8 @@
+[project]
+name = "judgecal"
+version = "0.1.0"
+description = "Check an LLM judge against human labels before you let it grade your agent"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2", "pyarrow>=14"]
+[tool.setuptools]
+packages = ["judgecal"]
